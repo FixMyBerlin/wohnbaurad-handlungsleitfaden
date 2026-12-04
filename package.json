@@ -48,18 +48,18 @@
   },
   "devDependencies": {
     "@tailwindcss/typography": "^0.5.20",
-    "@types/bun": "^1.4.4",
-    "@types/web": "^0.0.359",
-    "browserslist": "^4.29.5",
+    "@types/bun": "^1.4.5",
+    "@types/web": "^0.0.367",
+    "browserslist": "^4.29.6",
     "browserslist-to-esbuild": "^2.1.1",
-    "bun-types": "^1.4.4",
+    "bun-types": "^1.4.5",
     "husky": "^9.1.7",
-    "knip": "^6.44.1",
-    "oxfmt": "^0.75.0",
-    "oxlint": "^1.90.0",
-    "oxlint-tsgolint": "^7.0.2005",
+    "knip": "^6.49.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   },
   "browserslist": [
     "> 1%",
