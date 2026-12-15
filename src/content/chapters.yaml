@@ -17,9 +17,9 @@
   order: 3
 
 - id: recht
-  title: Rechtliche Rahmenbedingungen
+  title: Rechtliche Fragen klären
   number: 4
-  shortText: 'PLATZHALTER: Kurztext zum Kapitel Rechtliche Rahmenbedingungen'
+  shortText: 'Von den Rechtsgebieten über die Nutzungsmodelle bis zur Verkehrssicherungspflicht.'
   order: 4
 
 - id: finanzierung
